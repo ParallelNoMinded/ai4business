@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИИ во внутреннем аудите — практикумы с блокнотами Colab | AI4Business</title>
+<meta name="description" content="Открытый практический курс по применению ИИ во внутреннем аудите: приёмка данных, поиск аномальных проводок, риск-ориентированное планирование, генеративный ИИ в отчётности и аудит ИИ-моделей. Презентации, блокноты Google Colab и синтетические данные.">
+<meta name="keywords" content="ИИ во внутреннем аудите, машинное обучение в аудите, риск-ориентированное планирование, поиск аномалий в проводках, аудит моделей, генеративный ИИ, LLM, Google Colab, внутренний аудит, data analytics audit">
+<meta name="author" content="Андрей Носов">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://parallelnominded.github.io/ai4business/">
+<!-- Подтверждение прав для поисковиков: вставьте коды из Google Search Console и Яндекс Вебмастера -->
+<!-- <meta name="google-site-verification" content="КОД_GOOGLE"> -->
+<!-- <meta name="yandex-verification" content="КОД_ЯНДЕКС"> -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="ИИ во внутреннем аудите — практикумы AI4Business">
+<meta property="og:description" content="Пять практикумов: данные, аномалии, планирование аудита, генеративный ИИ, аудит моделей. Всё запускается в Google Colab.">
+<meta property="og:url" content="https://parallelnominded.github.io/ai4business/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Применение ИИ во внутреннем аудите",
+  "description": "Практический курс: приёмка данных, поиск аномальных операций, риск-ориентированное планирование аудита, генеративный ИИ в отчётности и управлении рисками, аудит ИИ-моделей.",
+  "inLanguage": "ru",
+  "url": "https://parallelnominded.github.io/ai4business/",
+  "isAccessibleForFree": true,
+  "provider": {"@type": "Person", "name": "Андрей Носов"},
+  "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "PT10H"},
+  "hasPart": [
+    {"@type": "LearningResource", "name": "Практикум 1. Приёмка данных и базовая линия"},
+    {"@type": "LearningResource", "name": "Практикум 2. Поиск нетипичных операций"},
+    {"@type": "LearningResource", "name": "Практикум 3. От результатов процедур к плану аудита"},
+    {"@type": "LearningResource", "name": "Практикум 4. Генеративный ИИ в отчётности и управлении рисками"},
+    {"@type": "LearningResource", "name": "Практикум 5. Аудит ИИ-моделей и итоговый мини-проект"}
+  ]
+}
+</script>
+<style>
+  :root { --navy:#0B2545; --teal:#0E7C86; --amber:#F2A541; --ink:#1B2A3A; --muted:#5B6B7B; --bg2:#EEF3F7; --line:#D9E2EA; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--ink); background:#fff; }
+  a { color:var(--teal); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+  header { background:var(--navy); color:#fff; padding:64px 0 56px; }
+  header .tag { display:inline-block; background:var(--amber); color:var(--navy); font-weight:700; font-size:13px; letter-spacing:.04em; padding:4px 12px; border-radius:999px; }
+  header h1 { font-family:Cambria, Georgia, serif; font-size:44px; line-height:1.15; margin:18px 0 14px; max-width:780px; }
+  header p { font-size:19px; color:#CADCFC; max-width:720px; margin:0 0 28px; }
+  .btn { display:inline-block; padding:12px 22px; border-radius:8px; font-weight:600; text-decoration:none; margin:0 10px 10px 0; }
+  .btn.primary { background:var(--teal); color:#fff; }
+  .btn.ghost { border:1px solid #CADCFC; color:#fff; }
+  section { padding:56px 0 8px; }
+  h2 { font-family:Cambria, Georgia, serif; font-size:30px; color:var(--navy); margin:0 0 20px; }
+  .facts { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:8px; }
+  .fact { background:var(--bg2); border-radius:12px; padding:18px; }
+  .fact b { display:block; font-size:32px; color:var(--teal); font-family:Cambria, Georgia, serif; }
+  .lessons { display:grid; gap:16px; }
+  .lesson { display:grid; grid-template-columns:56px 1fr; gap:18px; border:1px solid var(--line); border-radius:12px; padding:22px; }
+  .num { width:56px; height:56px; border-radius:50%; background:var(--teal); color:#fff; font:700 24px Cambria, Georgia, serif; display:flex; align-items:center; justify-content:center; }
+  .lesson h3 { margin:0 0 6px; font-size:20px; color:var(--navy); }
+  .lesson p { margin:0 0 10px; color:var(--muted); }
+  .links a { font-size:15px; margin-right:16px; white-space:nowrap; }
+  .new { background:var(--amber); color:var(--navy); font-size:12px; font-weight:700; padding:2px 8px; border-radius:999px; vertical-align:middle; margin-left:6px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th { background:var(--teal); color:#fff; text-align:left; padding:10px 12px; }
+  td { padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr:nth-child(even) td { background:var(--bg2); }
+  code { background:var(--bg2); padding:1px 6px; border-radius:4px; font-size:14px; }
+  ol li { margin-bottom:8px; }
+  footer { margin-top:56px; padding:28px 0; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  @media (max-width:760px) { header h1 { font-size:32px; } .facts { grid-template-columns:repeat(2,1fr); } .lesson { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="tag">ОТКРЫТЫЙ КУРС · AI4BUSINESS</span>
+    <h1>Искусственный интеллект во внутреннем аудите</h1>
+    <p>Пять практикумов: от приёмки выгрузки до аудита ИИ-моделей. Презентации, блокноты Google Colab и синтетические данные с известными ответами, чтобы каждый метод можно было честно измерить.</p>
+    <a class="btn primary" href="https://github.com/ParallelNoMinded/ai4business">Репозиторий на GitHub</a>
+    <a class="btn ghost" href="#lessons">Практикумы</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <div class="facts">
+      <div class="fact"><b>5</b>практикумов</div>
+      <div class="fact"><b>17</b>синтетических наборов данных</div>
+      <div class="fact"><b>105 тыс.</b>строк данных</div>
+      <div class="fact"><b>0 ₽</b>и ничего не нужно устанавливать</div>
+    </div>
+  </section>
+
+  <section id="lessons">
+    <h2>Практикумы</h2>
+    <div class="lessons">
+      <article class="lesson"><div class="num">1</div><div>
+        <h3>Приёмка данных и базовая линия</h3>
+        <p>Что проверить до запуска модели: полнота и качество выгрузки, журнал исключений, дрейф, базовая линия и precision@k, разбор журналов событий в шаблоны.</p>
+        <div class="links"><a href="https://colab.research.google.com/drive/1qm2gGMgaZKELJJofrmlHJ5Py9bziXjnj">Открыть в Colab</a><a href="https://github.com/ParallelNoMinded/ai4business/tree/main/lessons/1">Материалы</a></div>
+      </div></article>
+      <article class="lesson"><div class="num">2</div><div>
+        <h3>Поиск нетипичных операций</h3>
+        <p>От правил к рабочей очереди проверки: признаки под схемы нарушений, сравнение пяти методов, гибрид правил и Isolation Forest, причины срабатывания каждого алерта.</p>
+        <div class="links"><a href="https://colab.research.google.com/drive/1J7w-Czl1_1l6i_w64rdfk03hkj294SSc">Открыть в Colab</a><a href="https://github.com/ParallelNoMinded/ai4business/tree/main/lessons/2">Материалы</a></div>
+      </div></article>
+      <article class="lesson"><div class="num">3</div><div>
+        <h3>От результатов процедур к плану аудита <span class="new">ОБНОВЛЕНО</span></h3>
+        <p>Риск-ориентированное планирование: группировка находок, модель риска со сплитом по времени, калибровка, кривая решений, отбор объектов под бюджет, годовой план, выборка МУС, черновик программы аудита с помощью LLM. Добавлены теоретические вставки, подходы для продакшена и два рассказа для ведущего: по слайдам и по коду.</p>
+        <div class="links"><a href="https://colab.research.google.com/drive/1qA7aK8K0Nvw-0tdEjCbfT4UVPbMr7wBO">Открыть в Colab</a><a href="https://github.com/ParallelNoMinded/ai4business/tree/main/lessons/3">Материалы</a></div>
+      </div></article>
+      <article class="lesson"><div class="num">4</div><div>
+        <h3>Генеративный ИИ в отчётности и управлении рисками</h3>
+        <p>Строгий контур LLM-классификатора рисков, проверка трассировки утверждений отчёта, карта связанных рисков, план ручной проверки (интервал Уилсона, каппа Коэна), стресс-сценарии Монте-Карло.</p>
+        <div class="links"><a href="https://colab.research.google.com/drive/19lW_f6L2F599t6XC3YTLcnk7Gyak8uYQ">Открыть в Colab</a><a href="https://github.com/ParallelNoMinded/ai4business/tree/main/lessons/4">Материалы</a></div>
+      </div></article>
+      <article class="lesson"><div class="num">5</div><div>
+        <h3>Аудит ИИ-моделей и итоговый мини-проект</h3>
+        <p>Риски ИИ и регулирование, базовая валидация модели, проверка файла модели из открытых источников, справедливость по группам (DIR, EOD), эталонный мини-проект и отчёт с проверкой чисел.</p>
+        <div class="links"><a href="https://colab.research.google.com/drive/1PQg41s1D6oILg2Npr5lkrlYZAsSkCg1C">Открыть в Colab</a><a href="https://github.com/ParallelNoMinded/ai4business/tree/main/lessons/5">Материалы</a></div>
+      </div></article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Как начать</h2>
+    <ol>
+      <li>Откройте нужный практикум кнопкой «Открыть в Colab».</li>
+      <li>Сохраните копию: <b>Файл → Сохранить копию на Диске</b>.</li>
+      <li>Запустите всё: <b>Среда выполнения → Выполнить всё</b>.</li>
+      <li>Результаты появятся в панели <b>Файлы</b>, задания — в последней ячейке.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Данные</h2>
+    <p>Все наборы синтетические: в них заложены известные дефекты и нарушения, поэтому качество любого метода можно измерить. Реальных данных организаций нет.</p>
+    <table>
+      <tr><th>Набор</th><th>Содержание</th><th>Практикум</th></tr>
+      <tr><td><code>d1_ledger_*</code></td><td>Журнал проводок с дефектами выгрузки и дрейфом сумм</td><td>1</td></tr>
+      <tr><td><code>d2_ledger_anomalies_*</code></td><td>Проводки с пятью типами нарушений</td><td>2</td></tr>
+      <tr><td><code>d3_*</code></td><td>Регламенты, шаги процессов с RACI, внешние требования</td><td>2–5</td></tr>
+      <tr><td><code>d4_*</code></td><td>Вселенная аудита 420 × 5 лет и тексты 1 048 находок</td><td>3</td></tr>
+      <tr><td><code>d5_*</code></td><td>Риск-события, реестр рисков, статусы устранения</td><td>4</td></tr>
+      <tr><td><code>d6_*</code></td><td>Журнал закупок и данные модели оценки риска</td><td>5</td></tr>
+    </table>
+    <p><a href="https://github.com/ParallelNoMinded/ai4business/tree/main/data">Все данные и каталог полей →</a></p>
+  </section>
+
+  <section>
+    <h2>Для кого</h2>
+    <p>Для внутренних аудиторов, риск-менеджеров, специалистов второй линии и аналитиков данных, которые хотят применять машинное обучение и генеративный ИИ в проверках. Достаточно уметь запускать ячейки в Colab: код разбирается по строкам.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Автор курса — Андрей Носов, ведущий AI-архитектор, руководитель школы AI-архитекторов.
+    Материалы: <a href="https://github.com/ParallelNoMinded/ai4business">github.com/ParallelNoMinded/ai4business</a>.
+    Хотите предложить правку? <a href="https://github.com/ParallelNoMinded/ai4business/blob/main/CONTRIBUTING.md">Как внести изменения</a>.
+  </div>
+</footer>
+</body>
+</html>

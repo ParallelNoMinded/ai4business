@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://parallelnominded.github.io/ai4business/sitemap.xml
