@@ -345,7 +345,6 @@ BLOCK* ask <IP> to delete  <BLK> <BLK> <BLK> <BLK> <BLK> <BLK> <BLK> <BLK> <BLK>
 Постановка задачи
 Необходимо:
 1. Реализовать формулу мягкого смешивания:
-s = w ⋅ hit + (1 − w )⋅ rank ( IF_by_scheme)
 s=w⋅hit+(1−w)⋅rank(IF_by_scheme)
 2. Перебрать несколько значений веса w (от 0 до 10).
 3. Для каждого w рассчитать:
