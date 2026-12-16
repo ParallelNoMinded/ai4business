@@ -12,7 +12,7 @@
 Исправлено: Вместо заглушки local_llm теперь выполняется HTTP-запрос к Ollama API:
 POST http://localhost:11434/api/generate
 модель: qwen2.5:3b
-параметры: stream=False, format='json', options={'temperature': 0.2}
+параметры: stream=False, format='json', options={'temperature': 0.2} по факту скачал локально Ollamu, но запустить не получилось
 
 5_4
 Исправлено: история поставщика считается до даты операции (cumcount), тест срабатывает, есть контрольный эксперимент.
