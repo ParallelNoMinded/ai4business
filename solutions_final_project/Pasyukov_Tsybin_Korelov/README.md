@@ -2,9 +2,9 @@
 
 **Команда:** Пасюков М.О., Цыбин Д.Э., Корелов А.С.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1fiyLrpxkcjJx9EjG4vXdJvDhkli9g_Un)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1fiyLrpxkcjJx9EjG4vXdJvDhkli9g_Un?usp=sharing)
 
-**Ссылка на выполненный ноутбук в Google Colab:** https://colab.research.google.com/drive/1fiyLrpxkcjJx9EjG4vXdJvDhkli9g_Un
+**Ссылка на выполненный ноутбук в Google Colab:** https://colab.research.google.com/drive/1fiyLrpxkcjJx9EjG4vXdJvDhkli9g_Un?usp=sharing
 
 ## 1. О наборе данных и структуре ноутбука
 * **Источник данных:** открытый журнал событий *UCI ServiceNow: Incident Management Process Enriched Event Log* (`141 712` событий, `24 918` инцидентов, лицензия `CC BY 4.0`). Набор рекомендован на 1-й лекции курса (`w1`, таймкод `[00:25:26]`) и в презентации `Datasets.pptx` (слайд 12), при этом в ноутбуки курса не подключался и другими участниками потока не использовался.
