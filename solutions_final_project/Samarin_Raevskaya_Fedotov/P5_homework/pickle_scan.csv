@@ -1,0 +1,4 @@
+﻿файл,байт,sha256,до,после,решение
+logreg.pkl,1455,ad151b1bacac8507cd393be6017d2ec0b5d0bb59bbec81cd134db7d0fffe7352,—,—,нет флагов
+cwd.pkl,28,6b4be7ba09a25f329a99a508abde815dc29d94490a5fb5ab9e331c1034df4fc6,nt.getcwd,nt.getcwd,разобрать
+print.pkl,33,94ec85d0816a762ed1ad379178b1fda0eb3375521ae63900fabb4ddd54d19d2f,—,builtins.print,разобрать
