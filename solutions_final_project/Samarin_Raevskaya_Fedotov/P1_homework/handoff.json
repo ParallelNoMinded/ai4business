@@ -1,0 +1,15 @@
+{
+ "fingerprint_q1": "852dffd6a08e2b7c",
+ "fingerprint_q2": "7b572f9a284c607a",
+ "verdict_q1_raw": "ВЕРНУТЬ ВЛАДЕЛЬЦУ",
+ "excluded_q2": {
+  "полные дубли": 79,
+  "счёт/сумма невалидны": 157,
+  "проводка раньше создания": 56
+ },
+ "artifacts": [
+  "data_passport.csv",
+  "drift_report.csv",
+  "baseline_metrics.json"
+ ]
+}
