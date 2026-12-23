@@ -1,0 +1,40 @@
+code,category_code,category,check,result,passed,kind,detail
+A1,A,Структура данных,Схема P: все колонки,Ок,True,BLOCK,missing=[]
+A2,A,Структура данных,Объём P ≥ 1000,Ок,True,BLOCK,n=8000
+A3,A,Структура данных,amount — numeric,Ок,True,BLOCK,dtype=float64
+A4,A,Структура данных,date — datetime,Ок,True,BLOCK,dtype=datetime64[ns]
+A5,A,Структура данных,sup: sid+cat есть,Ок,True,BLOCK,
+A6,A,Структура данных,MED = 5 категорий,Ок,True,BLOCK,"keys=['Канцелярия', 'ИТ', 'Услуги', 'Оборудование', 'Консалтинг']"
+B1.doc,B,Полнота данных,Нет null: doc,Ок,True,BLOCK,0 null
+B1.cat,B,Полнота данных,Нет null: cat,Ок,True,BLOCK,0 null
+B1.req,B,Полнота данных,Нет null: req,Ок,True,WARN,0 null
+B1.sid,B,Полнота данных,Нет null: sid,Ок,True,BLOCK,0 null
+B1.amount,B,Полнота данных,Нет null: amount,Ок,True,BLOCK,0 null
+B1.appr,B,Полнота данных,Нет null: appr,Ок,True,WARN,0 null
+B1.date,B,Полнота данных,Нет null: date,Ок,True,BLOCK,0 null
+B1.inv,B,Полнота данных,Нет null: inv,Ок,True,WARN,0 null
+B1.label,B,Полнота данных,Нет null: label,Ок,True,BLOCK,0 null
+B3,B,Полнота данных,sup: нет null,Ок,True,BLOCK,0 null
+C1,C,Уникальность записей,doc уникален,Ок,True,BLOCK,0 dups
+C2,C,Уникальность записей,sup.sid уникален,Ок,True,BLOCK,
+C3,C,Уникальность записей,inv: дубли ≤ 100,Предупреждение,False,WARN,128 док.
+C4,C,Уникальность записей,sid+amount+inv: дубли ≤ 120,Ок,True,WARN,120
+D1,D,Валидность значений,amount ≥ 0,Ок,True,BLOCK,min=1390.43
+D2,D,Валидность значений,amount ≤ 1e6,Ок,True,WARN,"max=709,963"
+D3,D,Валидность значений,"hour ∈ [0,23]",Ок,True,BLOCK,min/max=1/17
+D4,D,Валидность значений,"appr ∈ [1,12]",Ок,True,BLOCK,min/max=1/12
+D5,D,Валидность значений,"req ∈ [1,12]",Ок,True,BLOCK,min/max=1/12
+D6,D,Валидность значений,cat ∈ CATS,Ок,True,BLOCK,лишние=set()
+D7,D,Валидность значений,sid ∈ sup,Ок,True,BLOCK,лишних=0
+D8,D,Валидность значений,inv формат N+7 цифр,Ок,True,WARN,
+E1,E,Согласованность полей,wk == date.wk≥5,Ок,True,BLOCK,расхождений=0
+E2,E,Согласованность полей,hour == date.hour,Ок,True,BLOCK,расхождений=0
+E3,E,Согласованность полей,cat == sup.cat: mismatch ≤ 1%,Ок,True,WARN,mismatch=0.0060 (48 док.)
+F1,F,Статистическая адекватность,Баланс категорий (chi² p>0.05),Ок,True,WARN,p=0.336
+F2.Канцелярия,F,Статистическая адекватность,amount ~ lognormal: Канцелярия,Ок,True,WARN,KS p=0.334
+F2.ИТ,F,Статистическая адекватность,amount ~ lognormal: ИТ,Предупреждение,False,WARN,KS p=0.000
+F2.Услуги,F,Статистическая адекватность,amount ~ lognormal: Услуги,Ок,True,WARN,KS p=0.339
+F2.Оборудование,F,Статистическая адекватность,amount ~ lognormal: Оборудование,Предупреждение,False,WARN,KS p=0.000
+F2.Консалтинг,F,Статистическая адекватность,amount ~ lognormal: Консалтинг,Предупреждение,False,WARN,KS p=0.000
+F3,F,Статистическая адекватность,Норма: hour ~ uniform 9–18,Ок,True,WARN,p=0.515
+F4,F,Статистическая адекватность,Норма: date в 130 буднях,Ок,True,WARN,вне диапазона=0

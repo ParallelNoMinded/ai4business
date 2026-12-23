@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "transactions_source": 80000,
+  "transactions_exported": 79940,
+  "q1_rows": 20000,
+  "q2_source_rows": 20000,
+  "q2_export_rows": 19940,
+  "anomaly_rate": 0.011975,
+  "synthetic_only": true
+}

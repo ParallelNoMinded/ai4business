@@ -1,0 +1,4 @@
+scenario,annual_probability,frequency_multiplier,downtime_hours,loss_share
+supplier_outage,0.04,2.0,4.0,0.15
+payment_fraud_wave,0.02,3.0,1.5,0.08
+approval_system_failure,0.03,2.5,6.0,0.12
