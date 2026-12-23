@@ -19,7 +19,7 @@
 
 | Задание | Результат | Файл |
 |---|---|---|
-| <b style="font-size:1.4em">Практикум 1</b> |
+| <b style="font-size:1.4em", color=brown>Практикум 1</b> |
 | 1. Подберите порог блокера для разрывов нумерации так, чтобы гейт различал «потеряно 0,3%» и «потеряно 0,03%» — проверьте на двух значениях |  | `P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb` |
 | 2. Добавьте проверку «круглые суммы» в `passport()` и решите: блокер или внимание |  | `P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb` |
 | 3. Внесите дрейф в один счёт Q2 и найдите его в `seg` |  | `P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb` |
