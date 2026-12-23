@@ -1,0 +1,41 @@
+number,last_group,first_prio,last_prio,res_hours_eff,close_lag_hours,max_reassignment,max_reopen,made_sla,rule_bucket,reason,sla_gaming_prob,jev_bucket,jev_conf,urgency_score,agree
+INC0024551,Group 65,1.0,3.0,213.4,27.95,2,0,False,sla_manipulation,понижен приоритет,0.47,complex_operational_case,0.72,1.57,0
+INC0024737,Group 57,3.0,2.0,216.76666666666668,120.81666666666666,8,0,False,sla_manipulation,понижен приоритет; пинг-понг (8 переназн.),0.51,routing_failure,0.81,2.28,0
+INC0024907,Group 20,3.0,3.0,213.18333333333334,120.6,2,1,False,sla_manipulation,переоткрытие,0.44,complex_operational_case,0.59,1.62,0
+INC0025123,Group 70,3.0,3.0,30.233333333333334,120.66666666666667,0,1,True,sla_manipulation,переоткрытие; долгое решение (dur_z=9.7),0.36,sla_manipulation,0.45,1.03,1
+INC0025126,Group 70,3.0,3.0,236.68333333333334,120.95,3,1,False,sla_manipulation,переоткрытие,0.47,complex_operational_case,0.63,1.66,0
+INC0025180,Group 65,1.0,2.0,876.2166666666667,120.05,3,0,False,sla_manipulation,понижен приоритет,0.47,complex_operational_case,0.88,2.03,0
+INC0025234,Group 70,3.0,3.0,344.55,120.7,12,2,False,sla_manipulation,переоткрытие; пинг-понг (12 переназн.); долгое решение (dur_z=17.0),0.46,routing_failure,0.85,1.77,0
+INC0025355,?,1.0,4.0,0.23333333333333334,0.3,1,0,True,sla_manipulation,понижен приоритет,0.45,sla_manipulation,0.61,0.91,1
+INC0025379,Group 23,3.0,3.0,0.1,120.31666666666666,1,1,True,sla_manipulation,переоткрытие,0.48,sla_manipulation,0.43,0.92,1
+INC0025514,Group 10,2.0,3.0,187.6,120.8,0,0,False,sla_manipulation,понижен приоритет,0.27,complex_operational_case,0.87,1.42,0
+INC0024638,Group 20,3.0,3.0,35.7,0.0,3,0,True,sla_manipulation,обход контроля закрытия (R5b),0.13,complex_operational_case,0.96,0.93,0
+INC0024897,Group 20,3.0,3.0,30.533333333333335,0.0,1,0,True,sla_manipulation,обход контроля закрытия (R5b); долгое решение (dur_z=3.8),0.11,complex_operational_case,0.8,0.74,0
+INC0024906,Group 20,3.0,3.0,28.083333333333332,0.0,1,0,True,sla_manipulation,обход контроля закрытия (R5b),0.09,complex_operational_case,0.72,0.67,0
+INC0025782,Group 53,1.0,1.0,6.366666666666666,0.016666666666666666,1,0,True,sla_manipulation,обход контроля закрытия (R5b),0.09,sla_manipulation,0.37,2.15,1
+INC0025946,Group 23,3.0,3.0,114.23333333333333,120.68333333333334,3,0,False,sla_manipulation,обход контроля закрытия (R5b),0.42,complex_operational_case,0.8,1.36,0
+INC0026917,Group 20,3.0,3.0,0.85,0.0,1,0,True,sla_manipulation,обход контроля закрытия (R5b),0.15,sla_manipulation,0.29,0.67,1
+INC0026920,Group 12,1.0,1.0,90.56666666666666,0.0,2,0,False,sla_manipulation,обход контроля закрытия (R5b),0.29,complex_operational_case,0.63,2.64,0
+INC0026976,Group 70,3.0,3.0,71.3,0.016666666666666666,0,0,True,sla_manipulation,обход контроля закрытия (R5b); долгое решение (dur_z=12.3),0.1,complex_operational_case,0.45,0.61,0
+INC0024553,Group 72,3.0,3.0,121.88333333333334,120.68333333333334,5,0,False,routing_failure,пинг-понг (5 переназн.),0.28,routing_failure,0.88,1.55,1
+INC0024576,Group 72,3.0,1.0,17.8,120.75,6,0,False,routing_failure,пинг-понг (6 переназн.),0.36,routing_failure,0.76,2.55,1
+INC0024694,Group 23,3.0,3.0,240.15,120.01666666666667,6,0,False,routing_failure,пинг-понг (6 переназн.); долгое решение (dur_z=6.5),0.26,routing_failure,0.91,1.71,1
+INC0024717,Group 27,3.0,3.0,77.83333333333333,120.01666666666667,5,0,True,routing_failure,пинг-понг (5 переназн.),0.19,routing_failure,0.93,0.94,1
+INC0024742,Group 70,3.0,3.0,774.8166666666667,120.63333333333334,5,0,False,routing_failure,пинг-понг (5 переназн.),0.35,routing_failure,0.84,1.5,1
+INC0024793,Group 70,3.0,3.0,340.6666666666667,120.03333333333333,5,0,False,routing_failure,пинг-понг (5 переназн.),0.25,routing_failure,0.84,1.68,1
+INC0024798,?,3.0,3.0,77.85,120.73333333333333,6,0,True,routing_failure,пинг-понг (6 переназн.); долгое решение (dur_z=5.0),0.34,routing_failure,0.96,1.27,1
+INC0024815,Group 23,3.0,3.0,1061.85,120.26666666666667,8,0,False,routing_failure,пинг-понг (8 переназн.),0.31,routing_failure,0.83,1.77,1
+INC0024496,Group 70,3.0,3.0,0.0,,0,0,True,fcr_accounting_artifact,нет resolved_at (R5a),0.3,fcr_accounting_artifact,0.93,0.87,1
+INC0024498,Group 70,3.0,3.0,0.0,,0,0,True,fcr_accounting_artifact,нет resolved_at (R5a),0.31,fcr_accounting_artifact,0.93,0.85,1
+INC0024538,Group 70,3.0,3.0,0.0,,0,0,True,fcr_accounting_artifact,нет resolved_at (R5a),0.29,fcr_accounting_artifact,0.91,0.8,1
+INC0024567,Group 70,3.0,3.0,0.0,,0,0,True,fcr_accounting_artifact,нет resolved_at (R5a),0.31,fcr_accounting_artifact,0.91,0.83,1
+INC0024900,Group 70,3.0,3.0,0.0,,0,0,True,fcr_accounting_artifact,нет resolved_at (R5a),0.29,fcr_accounting_artifact,0.88,0.86,1
+INC0024909,Group 70,3.0,3.0,0.0,,0,0,True,fcr_accounting_artifact,нет resolved_at (R5a),0.26,fcr_accounting_artifact,0.92,0.71,1
+INC0030405,Group 57,3.0,1.0,1564.5166666666667,120.03333333333333,0,0,False,complex_operational_case,"частые правки (mod=31, z=18.9)",0.25,complex_operational_case,0.95,2.56,1
+INC0024747,Group 37,3.0,1.0,1566.5666666666666,4496.75,1,0,False,complex_operational_case,"частые правки (mod=27, z=16.2)",0.24,complex_operational_case,0.93,2.35,1
+INC0028610,Group 54,3.0,1.0,149.85,120.33333333333333,2,0,False,complex_operational_case,"частые правки (mod=11, z=5.4)",0.32,complex_operational_case,0.92,2.53,1
+INC0029138,Group 65,3.0,1.0,72.06666666666666,3.6666666666666665,0,0,False,complex_operational_case,профильная аномалия IF (dur_z=0.3),0.16,complex_operational_case,0.93,2.49,1
+INC0026002,Group 9,3.0,3.0,6401.633333333333,120.1,2,0,False,complex_operational_case,"частые правки (mod=101, z=66.1)",0.24,complex_operational_case,0.97,1.76,1
+INC0033896,Group 65,3.0,1.0,329.6,120.73333333333333,0,0,False,complex_operational_case,"частые правки (mod=16, z=8.8)",0.26,complex_operational_case,0.96,2.41,1
+INC0030920,Group 65,3.0,1.0,162.18333333333334,120.16666666666667,0,0,False,complex_operational_case,"частые правки (mod=10, z=4.7)",0.3,complex_operational_case,0.95,2.56,1
+INC0028608,Group 54,3.0,1.0,150.23333333333332,120.06666666666666,2,0,False,complex_operational_case,"частые правки (mod=8, z=3.4)",0.3,complex_operational_case,0.91,2.47,1
