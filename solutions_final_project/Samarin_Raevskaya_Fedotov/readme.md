@@ -26,7 +26,7 @@
 | Задание | Результат | Файл |
 |---|---|---|
 | <b style="font-size:1.4em, color: brown">Практикум 1</b> |
-| 1. Подберите порог блокера для разрывов нумерации так, чтобы гейт различал «потеряно 0,3%» и «потеряно 0,03%» — проверьте на двух значениях | ✅&nbsp;Выполнено | `P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb` |
+| 1. Подберите порог блокера для разрывов нумерации так, чтобы гейт различал «потеряно 0,3%» и «потеряно 0,03%» — проверьте на двух значениях | ✅&nbsp;Выполнено | [Файл](solutions_final_project/Samarin_Raevskaya_Fedotov/P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb) |
 | 2. Добавьте проверку «круглые суммы» в `passport()` и решите: блокер или внимание | ✅&nbsp;Выполнено | `P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb` |
 | 3. Внесите дрейф в один счёт Q2 и найдите его в `seg` | ✅ Выполнено | `P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb` |
 | 4. Сравните P@k при k=50/200/500 и выберите k под ёмкость проверки 100 проводок в неделю | ✅ Выполнено | `P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb` |
