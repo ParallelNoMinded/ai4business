@@ -26,9 +26,26 @@
 | 4. Сравните P@k при k=50/200/500 и выберите k под ёмкость проверки 100 проводок в неделю |  | `P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb` |
 | 5. Найдите в Loghub три самых редких шаблона и объясните, что делать с ними аудитору |  | `P1_homework/P1_data_readiness_colab_HW_ready_v2.ipynb` |
 | Практикум 2 |  |  |
-
+| 1. Убрать `pair_share` и `user_day_cnt`: как меняется полнота по типам D и E? |  |`P2_homework/P2_anomalies_colab_HW_ready.ipynb` |
+| 2. Подберите вес в `гибрид` (сейчас правила идут строго первыми): сделайте мягкое смешивание и сравните P@200 |  | `P2_homework/P2_anomalies_colab_HW_ready.ipynb`|
+| 3. Выберите k под ёмкость 100 проводок в неделю и посчитайте p·V > c для своих V и c |  | `P2_homework/P2_anomalies_colab_HW_ready.ipynb`|
+| 4. Проверьте вручную 30 причин срабатывания: в скольких причины подтверждаются данными алерта? |  | `P2_homework/P2_anomalies_colab_HW_ready.ipynb`|
+| 5. Найдите в Loghub две самые необычные сессии и опишите, что проверит аудитор |  | `P2_homework/P2_anomalies_colab_HW_ready.ipynb`|
 | Практикум 3 |  |  |
-
+|1. Уберите `anom_alerts` и `months_since_audit`: как меняются PR-AUC и Lift@10% на всех объектах |  | `P3_homework/P3_audit_planning_colab_HW_ready.ipynb` |
+|2. Обучите модель на **всех** объектах (используя `y_true`) и сравните с обучением на проверенных: насколько велико смещение выборки? |  | `P3_homework/P3_audit_planning_colab_HW_ready.ipynb` |
+|3. Задайте бюджет 1000 и 3000 чел.-дней: как меняется отбор и реализованная ценность? |  | `P3_homework/P3_audit_planning_colab_HW_ready.ipynb` |
+|4. Измените допустимую ошибку TM в МУС с 2% до 1%: во сколько раз растёт выборка? |  | `P3_homework/P3_audit_planning_colab_HW_ready.ipynb` |
+|5. Проверьте 3 строки черновика программы: все ли процедуры есть в библиотеке и сопровождаются источником? |  | `P3_homework/P3_audit_planning_colab_HW_ready.ipynb` |
 | Практикум 4 |  |  |
-
+| 1. Замените `fake_llm` на вызов локальной модели и повторите блок 2: сколько ответов отклоняет валидатор? |  | `P4_homework/P4_genai_risk_colab_HW_ready.ipynb` |
+| 2. Добавьте в `check` проверку охвата (слова «по подразделению», «по банку») и измерьте полноту по этому типу |  | `P4_homework/P4_genai_risk_colab_HW_ready.ipynb` |
+| 3. Выберите размер выборки ручной проверки так, чтобы интервал для доли ошибок 10% был уже 0,10 |  | `P4_homework/P4_genai_risk_colab_HW_ready.ipynb` |
+| 4. Добавьте свой сценарий в JSON, пропустите через `validate` и посчитайте VaR99 и ES99 |  | `P4_homework/P4_genai_risk_colab_HW_ready.ipynb` |
+| 5. Увеличьте допустимый простой с 4 до 6 часов: как меняется P(простой > порога) по сценариям? |  | `P4_homework/P4_genai_risk_colab_HW_ready.ipynb` |
 | Практикум 5 |  |  |
+| 1. Измените порог отбора для справедливости (топ-10% → топ-5%) и повторите блок 5: как меняются DIR и EOD? |  | `P5_homework/P5_validation_project_colab_HW_ready.ipynb` |
+| 2. Добавьте проверку калибровки по группам (ECE для A и B) в отчёт валидации |  | `P5_homework/P5_validation_project_colab_HW_ready.ipynb` |
+| 3. Добавьте в `scan_pickle` свой список запрещённых имён и проверьте на трёх файлах |  | `P5_homework/P5_validation_project_colab_HW_ready.ipynb` |
+| 4. В проекте закупок добавьте тест «поставщик без истории + крупная сумма» и измерите precision |  | `P5_homework/P5_validation_project_colab_HW_ready.ipynb` |
+| 5. Постройте свой отчёт по шаблону: 5 утверждений, у каждого ссылка на источник, числа проверены кодом |  | `P5_homework/P5_validation_project_colab_HW_ready.ipynb` |
